@@ -4,6 +4,10 @@
 
 The official SDKs for [Ateliq](https://ateliq.co), AI for fashion and jewellery brands: use the [Ateliq API](https://ateliq.co/docs/api/) and add [Ateliq's web try-on](https://ateliq.co/docs/try-on/) to a website or app. No key is needed for the public API.
 
+<p><img src="media/sdk-cli.gif" alt="The ateliq CLI reading the gold price, plans and site search, then the Python SDK reading the gold price and products" width="760"></p>
+
+*The `ateliq` CLI (gold price, plans, search) and the Python SDK, against the live API. Real output, recorded 4 December 2026.*
+
 | | Install | Source | Guide |
 | --- | --- | --- | --- |
 | JavaScript and TypeScript SDK, with the `ateliq` CLI | `npm install ateliq` | [js/](js/) | [ateliq.co/docs/sdk](https://ateliq.co/docs/sdk/), [CLI](https://ateliq.co/docs/cli/) |
