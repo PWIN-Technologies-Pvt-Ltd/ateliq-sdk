@@ -1,0 +1,87 @@
+{
+  "name": "ateliq",
+  "version": "1.1.0",
+  "description": "Official Ateliq SDK and CLI: add Ateliq's web try-on to any website or React app (ateliq/tryon, ateliq/react), search ateliq.co, get Ateliq products, prices and AI agents, and request a demo. No key needed.",
+  "keywords": [
+    "ateliq",
+    "sdk",
+    "api",
+    "cli",
+    "fashion",
+    "jewellery",
+    "virtual-try-on",
+    "retail",
+    "ai-agents",
+    "mcp",
+    "try-on",
+    "shopify",
+    "hydrogen",
+    "woocommerce",
+    "nextjs",
+    "react"
+  ],
+  "homepage": "https://ateliq.co/docs/api/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PWIN-Technologies-Pvt-Ltd/ateliq-agent-plugin.git",
+    "directory": "packages/ateliq"
+  },
+  "bugs": {
+    "url": "https://ateliq.co/contact/",
+    "email": "pb@ateliq.co"
+  },
+  "license": "MIT",
+  "author": "PWIN Technologies Pvt Ltd (https://ateliq.co)",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./tryon": {
+      "types": "./tryon.d.ts",
+      "import": "./tryon.mjs",
+      "require": "./tryon.cjs",
+      "default": "./tryon.mjs"
+    },
+    "./react": {
+      "types": "./react.d.ts",
+      "import": "./react.mjs",
+      "require": "./react.cjs",
+      "default": "./react.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "ateliq": "bin/ateliq.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "tryon.cjs",
+    "tryon.mjs",
+    "tryon.d.ts",
+    "react.cjs",
+    "react.mjs",
+    "react.d.ts",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "react": ">=16.8"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "sideEffects": false
+}
