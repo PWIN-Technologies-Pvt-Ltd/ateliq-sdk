@@ -36,7 +36,8 @@ jobs:
       - run: npm pack --dry-run
 
   python:
-    runs-on: ubuntu-latest
+    # Python 3.9 has no build for ubuntu-latest (26.04); 24.04 still has it.
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     defaults:
       run:
